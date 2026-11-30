@@ -1,0 +1,11 @@
+{
+  "appId": "es.rolandocavour.perezoso",
+  "appName": "El año del perezoso",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#FAF6EE"
+  }
+}
